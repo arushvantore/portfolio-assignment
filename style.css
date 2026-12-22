@@ -107,12 +107,43 @@ a:hover {
    3) HERO / HEADER (first screen)
    ============================================================ */
 
+/* The hero section is a FLEX ROW:
+   text on the left, photo on the right.
+   flex-wrap: wrap lets the photo drop below the text on small screens. */
 .hero {
-    padding-top: 90px;      /* extra space at the top so it breathes */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;            /* vertically centers text and photo */
+    justify-content: space-between; /* text left, photo right */
+    gap: 40px;                      /* space between text and photo */
+    padding-top: 90px;              /* extra space at the top so it breathes */
     padding-bottom: 70px;
 }
 
-/* The big "Hi, I am Aarush" headline */
+/* The text block on the left.
+   flex: 1 1 480px = grow to fill the space, but never smaller than 480px. */
+.hero-text {
+    flex: 1 1 480px;
+}
+
+/* My photo on the right side of the first page.
+   width/height make it a fixed 300x300 box,
+   object-fit: cover crops the photo to fill the box without stretching,
+   border-radius: 50% makes it a circle. */
+.hero-photo {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #222630;      /* subtle dark border around the photo */
+}
+
+/* Hover: the photo border turns cyan */
+.hero-photo:hover {
+    border-color: #38BDF8;
+}
+
+/* The big "Hi, I am Arush" headline */
 .hero h1 {
     font-size: 52px;        /* very large text */
     line-height: 1.1;

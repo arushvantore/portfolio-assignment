@@ -59,33 +59,45 @@
          ============================================================ -->
     <header id="home" class="hero">
 
-        <!-- The big headline of the page -->
-        <h1>Hi, I am Aarush</h1>
+        <!-- LEFT SIDE: all the text of the first page.
+             This div groups the headline, subtitle, intro and button together,
+             so the photo can sit NEXT to it on the right. -->
+        <div class="hero-text">
 
-        <!-- The subtitle under the headline -->
-        <p class="subtitle">B.Tech Student — Software &amp; AI Essentials</p>
+            <!-- The big headline of the page -->
+            <h1>Hi, I am Arush</h1>
 
-        <!-- Two-sentence intro about me -->
-        <p class="intro">
-            I enjoy building small, useful software tools that make everyday tasks easier.
-            Right now I am exploring Artificial Intelligence — how LLMs work and how to use them responsibly.
-        </p>
+            <!-- The subtitle under the headline -->
+            <p class="subtitle">B.Tech Student — Software &amp; AI Essentials</p>
 
-        <!-- "Say Hi" BUTTON.
-             This is a normal <a> link that opens Gmail in "compose" mode.
-             The href below is Gmail's compose address:
-             https://mail.google.com/mail/?view=cm&to=EMAIL
-             "view=cm" means "compose message", "to=" pre-fills my email address.
-             target="_blank" opens it in a NEW tab. -->
-        <a class="say-hi" href="https://mail.google.com/mail/?view=cm&to=ark.cr7cosmic@gmail.com" target="_blank">
-            <!-- Inline SVG mail icon (a tiny drawing of an envelope, drawn with code) -->
-            <svg class="mail-icon" viewBox="0 0 24 24" width="18" height="18" fill="none"
-                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="M22 6l-10 7L2 6"></path>
-            </svg>
-            Say Hi
-        </a>
+            <!-- Two-sentence intro about me -->
+            <p class="intro">
+                I enjoy building small, useful software tools that make everyday tasks easier.
+                Right now I am exploring Artificial Intelligence — how LLMs work and how to use them responsibly.
+            </p>
+
+            <!-- "Say Hi" BUTTON.
+                 This is a normal <a> link that opens Gmail in "compose" mode.
+                 The href below is Gmail's compose address:
+                 https://mail.google.com/mail/?view=cm&to=EMAIL
+                 "view=cm" means "compose message", "to=" pre-fills my email address.
+                 target="_blank" opens it in a NEW tab. -->
+            <a class="say-hi" href="https://mail.google.com/mail/?view=cm&to=ark.cr7cosmic@gmail.com" target="_blank">
+                <!-- Inline SVG mail icon (a tiny drawing of an envelope, drawn with code) -->
+                <svg class="mail-icon" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="M22 6l-10 7L2 6"></path>
+                </svg>
+                Say Hi
+            </a>
+
+        </div>
+
+        <!-- RIGHT SIDE: my photo.
+             <img> = "image". src="photo.jpg" is the picture file in this same folder.
+             alt="..." is read aloud by screen readers if the picture cannot load. -->
+        <img class="hero-photo" src="photo.jpg" alt="Arush Prasad photo">
 
     </header>
 
