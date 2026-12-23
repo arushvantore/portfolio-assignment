@@ -1,13 +1,14 @@
 /* ============================================================
    Arush Prasad — portfolio stylesheet
-   Plain dark theme: background #0B0F19, white headings, gray text,
-   sky-blue accent #38BDF8. Plain HTML + CSS only, no JavaScript.
+   Clean, spacious dark layout: solid background #0D1117,
+   white headings, gray text, sky-blue accent #38BDF8.
+   Plain HTML + CSS only: no JavaScript, no frameworks.
    Every block has a short comment above it.
    ============================================================ */
 
-/* 1) The whole page: dark background, soft gray text, readable font */
+/* 1) The whole page: solid dark background, soft gray text, readable font */
 body {
-    background-color: #0B0F19;
+    background-color: #0D1117;
     color: #94A3B8;
     font-family: system-ui, -apple-system, sans-serif;
     margin: 0;
@@ -32,52 +33,52 @@ a:hover {
 /* 4) Headings: crisp white, generous space below */
 h1, h2, h3 {
     color: #FFFFFF;
-    margin: 0 0 15px 0;
+    margin: 0 0 20px 0;
 }
 
-/* 5) The big hero headline */
+/* 5) The big hero headline: large and bold */
 h1 {
-    font-size: 48px;
+    font-size: 60px;
+    font-weight: bold;
     line-height: 1.1;
     letter-spacing: -1px;
 }
 
-/* 6) Section headings with a sky-blue bar underneath */
+/* 6) Section headings: plain white, no underline bar */
 h2 {
-    font-size: 30px;
-    display: inline-block;
-    border-bottom: 3px solid #38BDF8;
-    padding-bottom: 6px;
-    margin-bottom: 25px;
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 30px;
 }
 
-/* 7) MAIN CONTAINER: centers all content with balanced breathing room */
+/* 7) MAIN CONTAINER: wide but centered, with lots of breathing room
+   (100px of empty space above and below every section) */
 .section, .hero, .footer {
-    max-width: 950px;
+    max-width: 1050px;
     margin: 0 auto;
-    padding: 40px 20px;
+    padding: 100px 25px;
 }
 
-/* 8) Sticky navigation bar: stays on top while scrolling */
+/* 8) Top navigation bar: sticky, same solid background as the page */
 .navbar {
     position: sticky;
     top: 0;
     z-index: 10;
-    background-color: #0B0F19;
+    background-color: #0D1117;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 10px;
-    padding: 16px 25px;
+    padding: 18px 25px;
     border-bottom: 1px solid #1E293B;
 }
 
-/* 9) My name in the navbar */
+/* 9) My name in the navbar, in normal Title Case */
 .brand {
     color: #FFFFFF;
     font-weight: bold;
-    font-size: 15px;
+    font-size: 16px;
 }
 
 /* 10) The list of links: a row with no bullet dots */
@@ -112,49 +113,48 @@ h2 {
     border: 1px solid #1E293B;
 }
 
-/* 14) HERO: text on the left, circular photo on the right */
+/* 14) HERO: big text on the left, circular photo on the right.
+   No border, no box, no gradient around the hero — just space. */
 .hero {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 40px;
-    padding-top: 60px;
-    padding-bottom: 60px;
+    gap: 50px;
 }
 
 /* 15) The text block, takes the free space on the left */
 .hero-text {
-    flex: 1 1 430px;
+    flex: 1 1 480px;
 }
 
-/* 16) Small sky-blue label above the headline */
-.kicker {
-    color: #38BDF8;
-    font-family: monospace;
-    font-size: 13px;
-    margin-bottom: 15px;
-}
-
-/* 17) The subtitle under the headline */
+/* 16) The subtitle under the headline, in sky blue */
 .subtitle {
-    color: #FFFFFF;
-    font-size: 17px;
-    margin: 0 0 15px 0;
+    color: #38BDF8;
+    font-size: 18px;
+    margin: 0 0 20px 0;
 }
 
-/* 18) The intro paragraph, kept narrow for easy reading */
+/* 17) The intro paragraph, kept narrow for easy reading */
 .intro {
-    max-width: 540px;
+    max-width: 560px;
     color: #94A3B8;
 }
 
-/* 19) "Say Hi" button: sky-blue, padded, rounded, smooth hover shift */
+/* 18) Buttons row: "Say Hi" and "Resume" sit side by side */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 10px;
+}
+
+/* 19) "Say Hi" button: solid sky blue, comfortable padding */
 .say-hi {
     display: inline-flex;
     align-items: center;
     gap: 8px;
     background-color: #38BDF8;
-    color: #0B0F19;
+    color: #0D1117;
     font-weight: bold;
     padding: 12px 24px;
     border-radius: 6px;
@@ -168,114 +168,89 @@ h2 {
 
 /* 20) The envelope icon inside the button inherits the button color */
 .mail-icon {
-    color: #0B0F19;
+    color: #0D1117;
 }
 
-/* 21) Stats bar: three boxes in one row */
-.stats {
-    display: flex;
-    border: 1px solid #1E293B;
-    border-radius: 8px;
-    margin-top: 35px;
-    max-width: 460px;
-    overflow: hidden;
-}
-
-/* 22) One stat box: number on top, small label under it */
-.stat {
-    flex: 1 1 0;
-    padding: 12px 14px;
-}
-
-/* 23) A thin line between the stat boxes */
-.stat + .stat {
-    border-left: 1px solid #1E293B;
-}
-
-/* 24) The big number inside a stat box */
-.stat strong {
-    display: block;
+/* 21) "Resume" button: clean sky-blue outline next to Say Hi */
+.resume-btn {
+    display: inline-block;
+    border: 1px solid #38BDF8;
     color: #38BDF8;
-    font-size: 24px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
 }
 
-/* 25) The small label inside a stat box */
-.stat span {
-    font-size: 11px;
-    color: #94A3B8;
+.resume-btn:hover {
+    background-color: #38BDF8;
+    color: #0D1117;
+    text-decoration: none;
 }
 
-/* 26) The photo box: photo plus caption, on the right */
+/* 22) The photo box on the right */
 .hero-photo-box {
     flex: 0 0 auto;
 }
 
-/* 27) The profile photo: plain rectangle with rounded corners, no frame */
+/* 23) The profile photo: large circle, no border, no frame, no glow */
 .hero-photo {
     display: block;
-    width: 260px;
-    height: 260px;
-    object-fit: cover;              /* crops the photo to fill the box */
-    border-radius: 8px;             /* slightly rounded corners */
+    width: 300px;
+    height: 300px;
+    object-fit: cover;              /* crops the photo to fill the circle */
+    border-radius: 50%;             /* turns the square into a circle */
+    border: none;                   /* no colored outline at all */
 }
 
-/* 28) Caption under the photo */
-.photo-caption {
-    font-family: monospace;
-    font-size: 12px;
-    color: #94A3B8;
-    margin-top: 12px;
-    text-align: center;
-}
-
-/* 29) Section tags like "// 01 - ABOUT": monospace and sky-blue */
+/* 24) Section tags like "// 01 - ABOUT": monospace and sky-blue */
 .section-label {
     font-family: monospace;
     color: #38BDF8;
     font-size: 13px;
     letter-spacing: 1px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
-/* 30) One gray sentence under a section heading */
+/* 25) One gray sentence under a section heading */
 .section-note {
     color: #64748B;
     font-size: 14px;
-    margin-top: -12px;
-    margin-bottom: 25px;
+    margin-top: -15px;
+    margin-bottom: 30px;
 }
 
-/* 31) The About paragraph */
+/* 26) The About paragraph, kept narrow */
 .about-text {
-    max-width: 740px;
+    max-width: 780px;
     color: #94A3B8;
 }
 
-/* 32) Card row: cards sit side by side, wrap to the next line if full */
+/* 27) Card row: cards sit side by side, wrap to the next line if full */
 .cards {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 24px;
 }
 
-/* 33) One card: dark card color, subtle border, rounded corners */
+/* 28) One card: dark card color, subtle border, rounded corners */
 .card {
     display: flex;
     flex-direction: column;
-    background-color: #0F1626;                     /* a bit lighter than the page */
+    background-color: #161B22;                     /* a bit lighter than the page */
     border: 1px solid #1E293B;
     border-radius: 8px;
-    padding: 20px;
+    padding: 24px;
     flex: 1 1 280px;
     transition: border-color 0.2s;                 /* smooth border change */
 }
 
-/* 34) Hover: the card border turns sky-blue (the card never moves) */
+/* 29) Hover: the card border turns sky-blue (the card never moves) */
 .card:hover {
     border-color: #38BDF8;
 }
 
-/* 35) The PR number line at the top of each PR card */
+/* 30) The PR number line at the top of each PR card */
 .pr-number {
     font-family: monospace;
     color: #38BDF8;
@@ -283,7 +258,7 @@ h2 {
     margin-bottom: 12px;
 }
 
-/* 36) Small green "COMPLETED" tag */
+/* 31) Small green "COMPLETED" tag */
 .done {
     color: #4ADE80;
     border: 1px solid #4ADE80;
@@ -293,7 +268,7 @@ h2 {
     margin-left: 6px;
 }
 
-/* 37) The tech bar at the top of each project card: sky-blue on dark */
+/* 32) The tech bar at the top of each project card */
 .banner {
     color: #38BDF8;
     background-color: #1E293B;
@@ -303,39 +278,39 @@ h2 {
     text-align: center;
     padding: 8px;
     border-radius: 6px;
-    margin-bottom: 15px;
+    margin-bottom: 16px;
 }
 
-/* 38) Gray description text inside cards, flex-grow pushes the link down */
+/* 33) Gray description text inside cards, flex-grow pushes the link down */
 .card p {
     color: #94A3B8;
     font-size: 14px;
     flex-grow: 1;
 }
 
-/* 39) The link at the bottom of every card */
+/* 34) The link at the bottom of every card */
 .card-link {
     color: #38BDF8;
     font-size: 13px;
-    margin-top: 15px;
+    margin-top: 16px;
 }
 
-/* 40) Heading row: big title left, "view all" link right */
+/* 35) Heading row: big title left, "view all" link right */
 .heading-row {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
     flex-wrap: wrap;
     gap: 10px;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
 }
 
-/* 41) The heading inside that row has no bar under it */
+/* 36) The heading inside that row has no space below it */
 .heading-row h2 {
     margin-bottom: 0;
 }
 
-/* 42) The boxed "view all" link */
+/* 37) The boxed "view all" link */
 .view-all {
     border: 1px solid #1E293B;
     color: #94A3B8;
@@ -351,19 +326,19 @@ h2 {
     text-decoration: none;
 }
 
-/* 43) Skills row: two cards side by side */
+/* 38) Skills row: two cards side by side */
 .skills-row {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 24px;
 }
 
-/* 44) One skill card: same look as the project cards */
+/* 39) One skill card: same look as the project cards */
 .skill-card {
-    background-color: #0F1626;
+    background-color: #161B22;
     border: 1px solid #1E293B;
     border-radius: 8px;
-    padding: 25px;
+    padding: 28px;
     flex: 1 1 300px;
     transition: border-color 0.2s;
 }
@@ -372,32 +347,31 @@ h2 {
     border-color: #38BDF8;
 }
 
-/* 45) One skill line, white text with a sky-blue arrow */
+/* 40) One skill line, white text with a sky-blue arrow */
 .skill {
     color: #FFFFFF;
     font-size: 15px;
-    margin: 8px 0;
+    margin: 9px 0;
 }
 
-/* 46) Footer: full width with a top line, centered text */
+/* 41) Footer: full width with a top line, centered text */
 .footer {
     max-width: none;
     border-top: 1px solid #1E293B;
     text-align: center;
-    padding: 50px 20px 40px;
+    padding: 80px 25px 50px;
 }
 
-/* 47) Footer headings and labels */
+/* 42) Footer heading and label */
 .footer h2, .footer .footer-label {
     color: #FFFFFF;
-    border-bottom-color: #38BDF8;
 }
 
-/* 48) The big email link, the main call to action */
+/* 43) The big email link, the main call to action */
 .big-mail {
     display: inline-block;
     color: #38BDF8;
-    font-size: 24px;
+    font-size: 26px;
     font-weight: bold;
     margin-bottom: 25px;
     border-bottom: 2px solid #38BDF8;
@@ -408,50 +382,25 @@ h2 {
     opacity: 0.75;                  /* a little lighter when hovered */
 }
 
-/* 49) One contact line */
+/* 44) One contact line */
 .contact-line {
     font-size: 15px;
     margin: 8px 0;
 }
 
-/* 50) Links inside the footer */
+/* 45) Links inside the footer */
 .footer a {
     color: #38BDF8;
 }
 
-/* 51) The small copyright line */
+/* 46) The small copyright line */
 .copyright {
     font-size: 12px;
     color: #64748B;
-    margin-top: 30px;
+    margin-top: 35px;
 }
 
-/* 53) Buttons row: the "Say Hi" and "Download Resume" buttons sit side by side */
-.hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 10px;
-}
-
-/* 54) "Download Resume" button: sky-blue outline, fills in on hover */
-.resume-btn {
-    display: inline-block;
-    border: 1px solid #38BDF8;
-    color: #38BDF8;
-    font-weight: bold;
-    padding: 12px 24px;
-    border-radius: 6px;
-    transition: background-color 0.2s, color 0.2s;   /* smooth color change */
-}
-
-.resume-btn:hover {
-    background-color: #38BDF8;
-    color: #0B0F19;
-    text-decoration: none;
-}
-
-/* 55) Small screens (under 768px): the hero text and photo stack
+/* 47) Small screens (under 768px): the hero text and photo stack
    vertically, one on top of the other. This is the only media query. */
 @media (max-width: 768px) {
     .hero {
@@ -459,10 +408,14 @@ h2 {
         align-items: flex-start;
     }
     .hero-photo {
-        width: 220px;
-        height: 220px;
+        width: 240px;
+        height: 240px;
     }
     h1 {
-        font-size: 36px;
+        font-size: 40px;
+    }
+    .section, .hero, .footer {
+        padding-top: 60px;
+        padding-bottom: 60px;
     }
 }
