@@ -14,7 +14,7 @@
 <body>
 
 <!-- ========== TOP NAVIGATION: sticky bar, name left, links right ========== -->
-<nav class="navbar glass">
+<nav class="navbar">
     <div class="brand">ARUSH PRASAD<span class="accent">_</span></div>
     <ul class="nav-links">
         <li><a href="#home">HOME</a></li>
@@ -23,6 +23,7 @@
         <li><a href="#software">SOFTWARE</a></li>
         <li><a href="#skills">SKILLS</a></li>
         <li><a href="#contact">CONTACT</a></li>
+        <li><a href="resume.pdf" target="_blank">RESUME</a></li>
         <li><a class="box" href="https://github.com/arushvantore" target="_blank">GH</a></li>
         <li><a class="box" href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">IN</a></li>
     </ul>
@@ -47,22 +48,30 @@
             Right now I am exploring Artificial Intelligence — how LLMs work and how to use them responsibly.
         </p>
 
-        <!-- "Say Hi" button: opens Gmail in compose mode, in a new tab.
-             The SVG is a small envelope icon drawn with code (no image file needed). -->
-        <a class="say-hi" href="https://mail.google.com/mail/?view=cm&to=ark.cr7cosmic@gmail.com" target="_blank">
-            <svg class="mail-icon" viewBox="0 0 24 24" width="16" height="16" fill="none"
-                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="M22 6l-10 7L2 6"></path>
-            </svg>
-            Say Hi
-        </a>
+        <!-- The two hero buttons side by side -->
+        <div class="hero-buttons">
+
+            <!-- "Say Hi" button: opens Gmail in compose mode, in a new tab.
+                 The SVG is a small envelope icon drawn with code (no image file needed). -->
+            <a class="say-hi" href="https://mail.google.com/mail/?view=cm&to=ark.cr7cosmic@gmail.com" target="_blank">
+                <svg class="mail-icon" viewBox="0 0 24 24" width="16" height="16" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="M22 6l-10 7L2 6"></path>
+                </svg>
+                Say Hi
+            </a>
+
+            <!-- "Download Resume" button: opens my resume PDF in a new tab -->
+            <a class="resume-btn" href="resume.pdf" target="_blank">Download Resume ↓</a>
+
+        </div>
 
         <!-- Stats bar: three numbers in one row -->
         <div class="stats">
-            <div class="stat glass"><strong>05</strong><span>PRs MERGED</span></div>
-            <div class="stat glass"><strong>07</strong><span>PROJECTS</span></div>
-            <div class="stat glass"><strong>02</strong><span>SKILL SETS</span></div>
+            <div class="stat"><strong>05</strong><span>PRs MERGED</span></div>
+            <div class="stat"><strong>07</strong><span>PROJECTS</span></div>
+            <div class="stat"><strong>02</strong><span>SKILL SETS</span></div>
         </div>
 
     </div>
@@ -97,7 +106,7 @@
     <div class="cards">
 
         <!-- PR 1 -->
-        <div class="card glass">
+        <div class="card">
             <p class="pr-number">PR #26 <span class="done">COMPLETED</span></p>
             <h3>F1-0115 explain cartesian_product.py</h3>
             <p>Explained what cartesian_product.py does — it prints pairs from two lists of numbers.</p>
@@ -105,7 +114,7 @@
         </div>
 
         <!-- PR 2 -->
-        <div class="card glass">
+        <div class="card">
             <p class="pr-number">PR #27 <span class="done">COMPLETED</span></p>
             <h3>verify lowercase count in question 5</h3>
             <p>Checked that the Counter class counts letters correctly and matched it against shell commands.</p>
@@ -113,7 +122,7 @@
         </div>
 
         <!-- PR 3 -->
-        <div class="card glass">
+        <div class="card">
             <p class="pr-number">PR #34 <span class="done">COMPLETED</span></p>
             <h3>document webcam camera not found edge case</h3>
             <p>Documented that webcam.py never stops its loop when no camera is connected.</p>
@@ -121,7 +130,7 @@
         </div>
 
         <!-- PR 4 -->
-        <div class="card glass">
+        <div class="card">
             <p class="pr-number">PR #39 <span class="done">COMPLETED</span></p>
             <h3>fix rook.py taken check bug</h3>
             <p>Fixed a bug where rook.py compared the wrong list sizes instead of checking x and y coordinates.</p>
@@ -129,7 +138,7 @@
         </div>
 
         <!-- PR 5 -->
-        <div class="card glass">
+        <div class="card">
             <p class="pr-number">PR #40 <span class="done">COMPLETED</span></p>
             <h3>add board position diagram to tic-tac-toe5.py</h3>
             <p>Added a beginner-friendly board position diagram; the tests still pass after the change.</p>
@@ -153,7 +162,7 @@
     <div class="cards">
 
         <!-- Project 1 -->
-        <div class="card glass">
+        <div class="card">
             <div class="banner">PYTHON • AI</div>
             <h3>mentor-kit</h3>
             <p>AI mentor kit: a read-only college portal plus study plans, notes and a quiz loop. Hand it to any AI and say "teach me".</p>
@@ -161,7 +170,7 @@
         </div>
 
         <!-- Project 2 -->
-        <div class="card glass">
+        <div class="card">
             <div class="banner">HTML • WEB AUDIO</div>
             <h3>lappy-transform-sound</h3>
             <p>A tiny web page where one tap plays a "transform" sound, generated live with the browser's Web Audio API.</p>
@@ -169,7 +178,7 @@
         </div>
 
         <!-- Project 3 -->
-        <div class="card glass">
+        <div class="card">
             <div class="banner">SHELL • LINUX</div>
             <h3>edge-network-radar</h3>
             <p>A small set of Shell scripts I wrote to run quick network checks straight from the command line.</p>
@@ -177,7 +186,7 @@
         </div>
 
         <!-- Project 4 -->
-        <div class="card glass">
+        <div class="card">
             <div class="banner">HTML • PHYSICS</div>
             <h3>collision_dynamics</h3>
             <p>An HTML page that visualises a simple collision-dynamics simulation directly in the browser — no libraries needed.</p>
@@ -185,7 +194,7 @@
         </div>
 
         <!-- Project 5 -->
-        <div class="card glass">
+        <div class="card">
             <div class="banner">PYTHON • FORK</div>
             <h3>geekcomputers-Python</h3>
             <p>My fork of the GeeksforGeeks Python examples. I studied the scripts, ran the tests, fixed bugs and opened pull requests.</p>
@@ -193,7 +202,7 @@
         </div>
 
         <!-- Project 6 -->
-        <div class="card glass">
+        <div class="card">
             <div class="banner">HTML • LLM</div>
             <h3>llm-pipeline-explorer</h3>
             <p>A single-file teaching page that explains the LLM pipeline: tokenizers, embeddings and an interactive 3D plot.</p>
@@ -201,7 +210,7 @@
         </div>
 
         <!-- Project 7 -->
-        <div class="card glass">
+        <div class="card">
             <div class="banner">PYTHON • CLI</div>
             <h3>schedule_planner</h3>
             <p>A Python schedule planner that turns my class timetable into a simple day-by-day plan.</p>
@@ -217,7 +226,7 @@
     <h2>Skills.</h2>
 
     <div class="skills-row">
-        <div class="skill-card glass">
+        <div class="skill-card">
             <h3>Software &amp; Git Essentials</h3>
             <p class="skill"><span class="accent">→</span> HTML5</p>
             <p class="skill"><span class="accent">→</span> CSS3</p>
@@ -225,7 +234,7 @@
             <p class="skill"><span class="accent">→</span> GitHub Pull Requests</p>
             <p class="skill"><span class="accent">→</span> Problem Solving</p>
         </div>
-        <div class="skill-card glass">
+        <div class="skill-card">
             <h3>AI &amp; Data Essentials</h3>
             <p class="skill"><span class="accent">→</span> Prompt Engineering</p>
             <p class="skill"><span class="accent">→</span> LLM Workflows</p>
@@ -244,6 +253,7 @@
     <a class="big-mail" href="mailto:ark.cr7cosmic@gmail.com">ark.cr7cosmic@gmail.com</a>
 
     <p class="contact-line">Phone: +91 97177 52190</p>
+    <p class="contact-line">Resume: <a href="resume.pdf" target="_blank">Download PDF ↗</a></p>
     <p class="contact-line">
         <a href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">LinkedIn ↗</a>
         &nbsp;|&nbsp;
