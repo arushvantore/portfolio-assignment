@@ -13,9 +13,9 @@
 </head>
 <body>
 
-<!-- ========== TOP NAVIGATION: name on the left, links on the right ========== -->
+<!-- ========== TOP NAVIGATION: sticky bar, name left, links right ========== -->
 <nav class="navbar">
-    <div class="brand">Arush Prasad_</div>
+    <div class="brand">ARUSH PRASAD<span class="accent">_</span></div>
     <ul class="nav-links">
         <li><a href="#home">HOME</a></li>
         <li><a href="#about">ABOUT</a></li>
@@ -23,29 +23,47 @@
         <li><a href="#software">SOFTWARE</a></li>
         <li><a href="#skills">SKILLS</a></li>
         <li><a href="#contact">CONTACT</a></li>
-        <li><a href="https://github.com/arushvantore" target="_blank">GH</a></li>
-        <li><a href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">IN</a></li>
+        <li><a class="box" href="https://github.com/arushvantore" target="_blank">GH</a></li>
+        <li><a class="box" href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">IN</a></li>
     </ul>
 </nav>
 
-<!-- ========== HERO: title, subtitle, intro, button and photo ========== -->
+<!-- ========== HERO: headline, intro, button, photo and stats ========== -->
 <header id="home" class="hero">
 
     <!-- Left side: all the text -->
     <div class="hero-text">
-        <h1>Hi, I am Arush</h1>
+
+        <!-- Small label above the headline -->
+        <p class="kicker">// B.TECH PORTFOLIO — 2026</p>
+
+        <!-- Big headline, "Arush" highlighted in the accent color -->
+        <h1>Hi, I am <span class="accent">Arush</span></h1>
+
         <p class="subtitle">B.Tech Student — Computer Science Engineering and AI</p>
+
         <p class="intro">
             I enjoy building small, useful software tools that make everyday tasks easier.
             Right now I am exploring Artificial Intelligence — how LLMs work and how to use them responsibly.
         </p>
 
         <!-- "Say Hi" button: opens Gmail in compose mode, in a new tab -->
-        <a class="say-hi" href="https://mail.google.com/mail/?view=cm&to=ark.cr7cosmic@gmail.com" target="_blank">Say Hi</a>
+        <a class="say-hi" href="https://mail.google.com/mail/?view=cm&to=ark.cr7cosmic@gmail.com" target="_blank">Say Hi →</a>
+
+        <!-- Stats bar: three numbers in one row -->
+        <div class="stats">
+            <div class="stat"><strong>05</strong><span>PRs MERGED</span></div>
+            <div class="stat"><strong>07</strong><span>PROJECTS</span></div>
+            <div class="stat"><strong>02</strong><span>SKILL SETS</span></div>
+        </div>
+
     </div>
 
-    <!-- Right side: my photo (photo.jpg is in the same folder) -->
-    <img class="hero-photo" src="photo.jpg" alt="Arush Prasad">
+    <!-- Right side: my photo with a caption under it -->
+    <div class="hero-photo-box">
+        <img class="hero-photo" src="photo.jpg" alt="Arush Prasad">
+        <p class="photo-caption">// B.TECH CSE &amp; AI — OPEN TO INTERNSHIPS</p>
+    </div>
 
 </header>
 
@@ -65,48 +83,49 @@
 <section id="assignments" class="section">
     <p class="section-label">// 02 - COURSEWORK PRs</p>
     <h2>GeeksforGeeks Assignments.</h2>
+    <p class="section-note">Five pull requests, all reviewed and merged.</p>
 
     <!-- The row that places the 5 cards side by side -->
     <div class="cards">
 
         <!-- PR 1 -->
         <div class="card">
-            <p class="pr-number">PR #26 — COMPLETED</p>
+            <p class="pr-number">PR #26 <span class="done">COMPLETED</span></p>
             <h3>F1-0115 explain cartesian_product.py</h3>
             <p>Explained what cartesian_product.py does — it prints pairs from two lists of numbers.</p>
-            <a href="https://github.com/nst-org/geekcomputers-Python/pull/26" target="_blank">View PR on GitHub →</a>
+            <a class="card-link" href="https://github.com/nst-org/geekcomputers-Python/pull/26" target="_blank">View PR on GitHub →</a>
         </div>
 
         <!-- PR 2 -->
         <div class="card">
-            <p class="pr-number">PR #27 — COMPLETED</p>
+            <p class="pr-number">PR #27 <span class="done">COMPLETED</span></p>
             <h3>verify lowercase count in question 5</h3>
             <p>Checked that the Counter class counts letters correctly and matched it against shell commands.</p>
-            <a href="https://github.com/nst-org/geekcomputers-Python/pull/27" target="_blank">View PR on GitHub →</a>
+            <a class="card-link" href="https://github.com/nst-org/geekcomputers-Python/pull/27" target="_blank">View PR on GitHub →</a>
         </div>
 
         <!-- PR 3 -->
         <div class="card">
-            <p class="pr-number">PR #34 — COMPLETED</p>
+            <p class="pr-number">PR #34 <span class="done">COMPLETED</span></p>
             <h3>document webcam camera not found edge case</h3>
             <p>Documented that webcam.py never stops its loop when no camera is connected.</p>
-            <a href="https://github.com/nst-org/geekcomputers-Python/pull/34" target="_blank">View PR on GitHub →</a>
+            <a class="card-link" href="https://github.com/nst-org/geekcomputers-Python/pull/34" target="_blank">View PR on GitHub →</a>
         </div>
 
         <!-- PR 4 -->
         <div class="card">
-            <p class="pr-number">PR #39 — COMPLETED</p>
+            <p class="pr-number">PR #39 <span class="done">COMPLETED</span></p>
             <h3>fix rook.py taken check bug</h3>
             <p>Fixed a bug where rook.py compared the wrong list sizes instead of checking x and y coordinates.</p>
-            <a href="https://github.com/nst-org/geekcomputers-Python/pull/39" target="_blank">View PR on GitHub →</a>
+            <a class="card-link" href="https://github.com/nst-org/geekcomputers-Python/pull/39" target="_blank">View PR on GitHub →</a>
         </div>
 
         <!-- PR 5 -->
         <div class="card">
-            <p class="pr-number">PR #40 — COMPLETED</p>
+            <p class="pr-number">PR #40 <span class="done">COMPLETED</span></p>
             <h3>add board position diagram to tic-tac-toe5.py</h3>
             <p>Added a beginner-friendly board position diagram; the tests still pass after the change.</p>
-            <a href="https://github.com/nst-org/geekcomputers-Python/pull/40" target="_blank">View PR on GitHub →</a>
+            <a class="card-link" href="https://github.com/nst-org/geekcomputers-Python/pull/40" target="_blank">View PR on GitHub →</a>
         </div>
 
     </div>
@@ -119,7 +138,7 @@
     <!-- Title on the left, "view all" link on the right -->
     <div class="heading-row">
         <h2>Things I've built.</h2>
-        <a href="https://github.com/arushvantore?tab=repositories" target="_blank">VIEW ALL ON GITHUB →</a>
+        <a class="view-all" href="https://github.com/arushvantore?tab=repositories" target="_blank">VIEW ALL ON GITHUB →</a>
     </div>
 
     <!-- The row that places the 7 cards side by side -->
@@ -130,7 +149,7 @@
             <div class="banner">PYTHON • AI</div>
             <h3>mentor-kit</h3>
             <p>AI mentor kit: a read-only college portal plus study plans, notes and a quiz loop. Hand it to any AI and say "teach me".</p>
-            <a href="https://github.com/arushvantore/mentor-kit" target="_blank">GitHub →</a>
+            <a class="card-link" href="https://github.com/arushvantore/mentor-kit" target="_blank">GitHub →</a>
         </div>
 
         <!-- Project 2 -->
@@ -138,7 +157,7 @@
             <div class="banner">HTML • WEB AUDIO</div>
             <h3>lappy-transform-sound</h3>
             <p>A tiny web page where one tap plays a "transform" sound, generated live with the browser's Web Audio API.</p>
-            <a href="https://github.com/arushvantore/lappy-transform-sound" target="_blank">GitHub →</a>
+            <a class="card-link" href="https://github.com/arushvantore/lappy-transform-sound" target="_blank">GitHub →</a>
         </div>
 
         <!-- Project 3 -->
@@ -146,7 +165,7 @@
             <div class="banner">SHELL • LINUX</div>
             <h3>edge-network-radar</h3>
             <p>A small set of Shell scripts I wrote to run quick network checks straight from the command line.</p>
-            <a href="https://github.com/arushvantore/edge-network-radar" target="_blank">GitHub →</a>
+            <a class="card-link" href="https://github.com/arushvantore/edge-network-radar" target="_blank">GitHub →</a>
         </div>
 
         <!-- Project 4 -->
@@ -154,7 +173,7 @@
             <div class="banner">HTML • PHYSICS</div>
             <h3>collision_dynamics</h3>
             <p>An HTML page that visualises a simple collision-dynamics simulation directly in the browser — no libraries needed.</p>
-            <a href="https://github.com/arushvantore/collision_dynamics" target="_blank">GitHub →</a>
+            <a class="card-link" href="https://github.com/arushvantore/collision_dynamics" target="_blank">GitHub →</a>
         </div>
 
         <!-- Project 5 -->
@@ -162,7 +181,7 @@
             <div class="banner">PYTHON • FORK</div>
             <h3>geekcomputers-Python</h3>
             <p>My fork of the GeeksforGeeks Python examples. I studied the scripts, ran the tests, fixed bugs and opened pull requests.</p>
-            <a href="https://github.com/arushvantore/geekcomputers-Python" target="_blank">GitHub →</a>
+            <a class="card-link" href="https://github.com/arushvantore/geekcomputers-Python" target="_blank">GitHub →</a>
         </div>
 
         <!-- Project 6 -->
@@ -170,7 +189,7 @@
             <div class="banner">HTML • LLM</div>
             <h3>llm-pipeline-explorer</h3>
             <p>A single-file teaching page that explains the LLM pipeline: tokenizers, embeddings and an interactive 3D plot.</p>
-            <a href="https://github.com/arushvantore/llm-pipeline-explorer" target="_blank">GitHub →</a>
+            <a class="card-link" href="https://github.com/arushvantore/llm-pipeline-explorer" target="_blank">GitHub →</a>
         </div>
 
         <!-- Project 7 -->
@@ -178,7 +197,7 @@
             <div class="banner">PYTHON • CLI</div>
             <h3>schedule_planner</h3>
             <p>A Python schedule planner that turns my class timetable into a simple day-by-day plan.</p>
-            <a href="https://github.com/arushvantore/schedule_planner" target="_blank">GitHub →</a>
+            <a class="card-link" href="https://github.com/arushvantore/schedule_planner" target="_blank">GitHub →</a>
         </div>
 
     </div>
@@ -192,23 +211,37 @@
     <div class="skills-row">
         <div class="skill-card">
             <h3>Software &amp; Git Essentials</h3>
-            <p>HTML5 • CSS3 • Git • GitHub Pull Requests • Problem Solving</p>
+            <p class="skill"><span class="accent">→</span> HTML5</p>
+            <p class="skill"><span class="accent">→</span> CSS3</p>
+            <p class="skill"><span class="accent">→</span> Git</p>
+            <p class="skill"><span class="accent">→</span> GitHub Pull Requests</p>
+            <p class="skill"><span class="accent">→</span> Problem Solving</p>
         </div>
         <div class="skill-card">
             <h3>AI &amp; Data Essentials</h3>
-            <p>Prompt Engineering • LLM Workflows • Python Basics • Data Analysis</p>
+            <p class="skill"><span class="accent">→</span> Prompt Engineering</p>
+            <p class="skill"><span class="accent">→</span> LLM Workflows</p>
+            <p class="skill"><span class="accent">→</span> Python Basics</p>
+            <p class="skill"><span class="accent">→</span> Data Analysis</p>
         </div>
     </div>
 </section>
 
-<!-- ========== CONTACT & FOOTER ========== -->
+<!-- ========== CONTACT & FOOTER: inverted accent block ========== -->
 <footer id="contact" class="footer">
-    <p class="section-label">// 05 - CONTACT</p>
+    <p class="section-label footer-label">// 05 - CONTACT</p>
     <h2>Let's talk.</h2>
+
+    <!-- Big email link, the main call to action -->
+    <a class="big-mail" href="mailto:ark.cr7cosmic@gmail.com">ark.cr7cosmic@gmail.com</a>
+
     <p class="contact-line">Phone: +91 XXXXX XXXXX</p>
-    <p class="contact-line">Gmail: <a href="mailto:ark.cr7cosmic@gmail.com">ark.cr7cosmic@gmail.com</a></p>
-    <p class="contact-line">LinkedIn: <a href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">arush-prasad-9b0aa1414</a></p>
-    <p class="contact-line">GitHub: <a href="https://github.com/arushvantore" target="_blank">github.com/arushvantore</a></p>
+    <p class="contact-line">
+        <a href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">LinkedIn ↗</a>
+        &nbsp;|&nbsp;
+        <a href="https://github.com/arushvantore" target="_blank">GitHub ↗</a>
+    </p>
+
     <p class="copyright">© 2026 Arush Prasad — Built with plain HTML &amp; CSS.</p>
 </footer>
 

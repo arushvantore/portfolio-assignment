@@ -1,200 +1,432 @@
 /* ============================================================
    Arush Prasad — portfolio stylesheet
-   Style: Minimalist Brutalism (pure black, pure white, sharp corners)
+   Look: modern brutalist — black, white and one yellow accent.
+   HTML + CSS only: no JavaScript, no frameworks.
    Every rule has a short comment above it.
    ============================================================ */
 
-/* 1) The whole page: black background, white text, monospace font */
+/* 1) Page: near-black background, off-white text, monospace font */
 body {
-    background-color: #000000;
-    color: #FFFFFF;
+    background-color: #0A0A0A;
+    color: #F2F2F2;
     font-family: monospace;
     margin: 0;
     line-height: 1.6;
 }
 
-/* 2) All headings are white with space below them */
-h1, h2, h3 {
-    color: #FFFFFF;
-    margin: 0 0 15px 0;
+/* 2) The accent color class: yellow text (used on highlights) */
+.accent {
+    color: #FFE500;
 }
 
-/* 3) All links are white and underlined so they are easy to spot */
+/* 3) Links: off-white, underlined only when the mouse is over them */
 a {
-    color: #FFFFFF;
+    color: #F2F2F2;
+    text-decoration: none;
 }
 
-/* 4) Every section is centered with a maximum width */
+a:hover {
+    text-decoration: underline;
+}
+
+/* 4) Big headline: large, tight, bold */
+h1 {
+    font-size: 56px;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin: 0 0 18px 0;
+}
+
+/* 5) Section headings with a yellow underline bar below them */
+h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+    margin: 0 0 25px 0;
+    display: inline-block;
+    border-bottom: 4px solid #FFE500;
+    padding-bottom: 6px;
+}
+
+/* 6) Card headings */
+h3 {
+    font-size: 17px;
+    margin: 0 0 10px 0;
+}
+
+/* 7) Every section is centered with a maximum width and a divider line above */
 .section, .hero, .footer {
-    max-width: 1000px;
+    max-width: 1050px;
     margin: 0 auto;
-    padding: 50px 25px;
+    padding: 60px 25px;
 }
 
-/* 5) Navigation bar: one row, name left, links right, white line below */
+.section {
+    border-top: 1px solid #262626;
+}
+
+/* 8) Sticky navigation bar: stays on top while scrolling.
+   position: sticky keeps it fixed at the top, background covers the page. */
 .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #0A0A0A;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 25px;
-    border-bottom: 2px solid #FFFFFF;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px 25px;
+    border-bottom: 2px solid #FFE500;
 }
 
-/* 6) My name in the navigation bar */
+/* 9) My name in the navbar */
 .brand {
     color: #FFFFFF;
     font-weight: bold;
+    font-size: 16px;
 }
 
-/* 7) The list of navigation links, in a row with no bullet dots */
+/* 10) The list of links, in a row, no bullet dots */
 .nav-links {
     display: flex;
     list-style: none;
     margin: 0;
     padding: 0;
-    gap: 15px;
+    flex-wrap: wrap;
+    gap: 6px;
 }
 
-/* 8) Each navigation link, small and white */
+/* 11) Each nav link: small, padded, with a smooth color change on hover */
 .nav-links a {
-    color: #FFFFFF;
-    font-size: 13px;
+    color: #F2F2F2;
+    font-size: 12px;
+    padding: 6px 9px;
+    border: 1px solid transparent;
+    transition: background-color 0.2s, color 0.2s;
 }
 
-/* 9) Hero: text on the left, photo on the right (wraps on small screens) */
+/* 12) Hover: the link flips to a yellow block with black text */
+.nav-links a:hover {
+    background-color: #FFE500;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* 13) The boxed GH / IN links always show their border */
+.nav-links a.box {
+    border: 1px solid #F2F2F2;
+}
+
+/* 14) Hero: text left, photo right (wraps on small screens) */
 .hero {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 30px;
+    gap: 40px;
+    padding-top: 70px;
+    padding-bottom: 70px;
 }
 
-/* 10) The text block of the hero, takes the free space */
+/* 15) The text block, takes the free space */
 .hero-text {
-    flex: 1 1 400px;
+    flex: 1 1 430px;
 }
 
-/* 11) The subtitle under the big headline */
+/* 16) Small label above the headline */
+.kicker {
+    color: #FFE500;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* 17) Subtitle line under the headline */
 .subtitle {
-    color: #FFFFFF;
-    font-size: 18px;
+    color: #F2F2F2;
+    font-size: 17px;
+    margin: 0 0 15px 0;
 }
 
-/* 12) The intro paragraph, kept narrow so it is easy to read */
+/* 18) Intro paragraph, kept narrow for easy reading */
 .intro {
-    max-width: 600px;
+    max-width: 560px;
+    color: #B3B3B3;
 }
 
-/* 13) My photo: sharp square, 2px white border */
-.hero-photo {
-    width: 260px;
-    height: 260px;
-    object-fit: cover;
-    border: 2px solid #FFFFFF;
-}
-
-/* 14) "Say Hi" button: white box, black text, sharp corners */
+/* 19) "Say Hi" button: yellow block, black text, smooth invert on hover */
 .say-hi {
     display: inline-block;
-    background-color: #FFFFFF;
+    background-color: #FFE500;
     color: #000000;
-    padding: 12px 22px;
-    border: 2px solid #FFFFFF;
-    text-decoration: none;
     font-weight: bold;
+    padding: 13px 26px;
+    border: 2px solid #FFE500;
+    margin-top: 10px;
+    transition: background-color 0.2s, color 0.2s;
 }
 
-/* 15) Small label above each section heading */
+.say-hi:hover {
+    background-color: #0A0A0A;
+    color: #FFE500;
+    text-decoration: none;
+}
+
+/* 20) Stats bar: one row of three boxes with shared borders */
+.stats {
+    display: flex;
+    border: 2px solid #F2F2F2;
+    margin-top: 35px;
+    max-width: 480px;
+}
+
+/* 21) One stat box: number on top, small label under it */
+.stat {
+    flex: 1 1 0;
+    padding: 12px 14px;
+}
+
+/* 22) A line between the stat boxes */
+.stat + .stat {
+    border-left: 2px solid #F2F2F2;
+}
+
+/* 23) The big number inside a stat box */
+.stat strong {
+    display: block;
+    color: #FFE500;
+    font-size: 24px;
+}
+
+/* 24) The small label inside a stat box */
+.stat span {
+    font-size: 11px;
+    color: #B3B3B3;
+}
+
+/* 25) Photo box: photo plus caption, on the right */
+.hero-photo-box {
+    flex: 0 0 auto;
+}
+
+/* 26) The photo: tall rectangle with a yellow frame */
+.hero-photo {
+    display: block;
+    width: 300px;
+    height: 360px;
+    object-fit: cover;
+    border: 3px solid #FFE500;
+}
+
+/* 27) Caption under the photo */
+.photo-caption {
+    font-size: 12px;
+    color: #B3B3B3;
+    margin-top: 10px;
+}
+
+/* 28) Small label above each section heading */
 .section-label {
+    color: #FFE500;
     font-size: 13px;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
-/* 16) The About paragraph, kept narrow */
+/* 29) One grey sentence under a section heading */
+.section-note {
+    color: #808080;
+    margin-top: -15px;
+    margin-bottom: 25px;
+}
+
+/* 30) The About paragraph, kept narrow */
 .about-text {
-    max-width: 750px;
+    max-width: 760px;
+    color: #B3B3B3;
 }
 
-/* 17) Card row: cards sit side by side and wrap to the next line if full */
+/* 31) Card row: cards sit side by side and wrap to the next line if full */
 .cards {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
 
-/* 18) One card: white border, sharp corners, minimum width 280px */
+/* 32) One card: dark box, white border, links pushed to the bottom.
+   flex-direction: column stacks the parts of the card top to bottom. */
 .card {
-    border: 2px solid #FFFFFF;
-    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    background-color: #111111;
+    border: 1px solid #262626;
+    padding: 22px;
     flex: 1 1 280px;
+    transition: border-color 0.2s, transform 0.2s;
 }
 
-/* 19) The PR number line at the top of each assignment card */
+/* 33) Hover: the card border turns yellow and the card lifts slightly */
+.card:hover {
+    border-color: #FFE500;
+    transform: translateY(-4px);
+}
+
+/* 34) The PR number line with its green COMPLETED tag */
 .pr-number {
     font-size: 13px;
-    margin-bottom: 10px;
+    color: #FFE500;
+    margin-bottom: 12px;
 }
 
-/* 20) The white tech bar at the top of each project card */
+/* 35) Small green tag showing the PR is done */
+.done {
+    color: #4ADE80;
+    border: 1px solid #4ADE80;
+    font-size: 10px;
+    padding: 2px 7px;
+    margin-left: 6px;
+}
+
+/* 36) The white tech bar at the top of each project card */
 .banner {
-    background-color: #FFFFFF;
+    background-color: #F2F2F2;
     color: #000000;
-    padding: 8px;
     font-size: 12px;
     text-align: center;
+    padding: 8px;
     margin-bottom: 15px;
 }
 
-/* 21) Heading row: big title left, "view all" link right */
+/* 37) Grey description text inside cards */
+.card p {
+    color: #B3B3B3;
+    font-size: 14px;
+    flex-grow: 1;
+}
+
+/* 38) The link at the bottom of every card, yellow on hover */
+.card-link {
+    color: #FFE500;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+/* 39) Heading row: big title left, "view all" link right */
 .heading-row {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-end;
     flex-wrap: wrap;
     gap: 10px;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
-/* 22) The heading inside that row has no space below it */
+/* 40) The heading inside that row has no yellow bar (it is on the row edge) */
 .heading-row h2 {
     margin-bottom: 0;
 }
 
-/* 23) Skills row: two cards side by side */
+/* 41) The "view all" link, boxed */
+.view-all {
+    border: 1px solid #F2F2F2;
+    padding: 9px 14px;
+    font-size: 12px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.view-all:hover {
+    background-color: #FFE500;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* 42) Skills row: two cards side by side */
 .skills-row {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
 
-/* 24) One skill card: white border, sharp corners */
+/* 43) One skill card: dark box, yellow border on hover */
 .skill-card {
-    border: 2px solid #FFFFFF;
-    padding: 20px;
+    background-color: #111111;
+    border: 1px solid #262626;
+    padding: 25px;
     flex: 1 1 300px;
+    transition: border-color 0.2s;
 }
 
-/* 25) The skill list text has no extra space around it */
-.skill-card p {
-    margin: 0;
+.skill-card:hover {
+    border-color: #FFE500;
 }
 
-/* 26) Footer: full width, white line on top, centered text */
+/* 44) One skill line */
+.skill {
+    color: #F2F2F2;
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+/* 45) Footer: full-width YELLOW block with black text (the big finish) */
 .footer {
     max-width: none;
-    border-top: 2px solid #FFFFFF;
+    background-color: #FFE500;
+    color: #000000;
     text-align: center;
+    padding: 60px 25px 40px;
 }
 
-/* 27) One contact line */
+/* 46) Footer headings and labels are black */
+.footer h2, .footer .footer-label {
+    color: #000000;
+    border-bottom-color: #000000;
+}
+
+/* 47) The big email link, black and underlined on hover */
+.big-mail {
+    display: inline-block;
+    color: #000000;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #000000;
+}
+
+.big-mail:hover {
+    opacity: 0.7;
+    text-decoration: none;
+}
+
+/* 48) One contact line */
 .contact-line {
     font-size: 15px;
     margin: 8px 0;
 }
 
-/* 28) The small copyright line at the bottom */
+/* 49) Links inside the footer are black */
+.footer a {
+    color: #000000;
+    font-weight: bold;
+}
+
+/* 50) The small copyright line */
 .copyright {
     font-size: 12px;
-    margin-top: 30px;
+    color: #000000;
+    margin-top: 35px;
+}
+
+/* 51) Small screens: smaller headline and a full-width photo.
+   This is the only media query — it applies below 640px wide. */
+@media (max-width: 640px) {
+    h1 {
+        font-size: 36px;
+    }
+    .hero-photo {
+        width: 100%;
+        height: 300px;
+    }
 }
