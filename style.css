@@ -1,493 +1,200 @@
 /* ============================================================
-   PERSONAL PORTFOLIO — style.css
-   This file styles index.html.
-   index.html loads this file with:
-   <link rel="stylesheet" href="style.css">
-   Every rule below has two parts:
-   SELECTOR { PROPERTY: VALUE; }
-   The selector says WHICH element to style,
-   the properties say HOW it should look.
+   Arush Prasad — portfolio stylesheet
+   Style: Minimalist Brutalism (pure black, pure white, sharp corners)
+   Every rule has a short comment above it.
    ============================================================ */
 
-
-/* ============================================================
-   1) BASE / PAGE DEFAULTS
-   This is the "global" part: it sets the look of the whole page.
-   ============================================================ */
-
-/* body = the whole page.
-   We give it the deep black/charcoal background and grey text. */
+/* 1) The whole page: black background, white text, monospace font */
 body {
-    background-color: #0B0D10;          /* deep black background   */
-    color: #94A3B8;                     /* muted grey body text    */
-    font-family: Arial, Helvetica, sans-serif;  /* simple system font */
-    margin: 0;                           /* remove the browser's default gap */
-    line-height: 1.6;                    /* comfortable spacing between lines */
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: monospace;
+    margin: 0;
+    line-height: 1.6;
 }
 
-/* All headings are crisp white */
+/* 2) All headings are white with space below them */
 h1, h2, h3 {
     color: #FFFFFF;
     margin: 0 0 15px 0;
 }
 
-/* All links inside text are cyan; links keep a clean look */
+/* 3) All links are white and underlined so they are easy to spot */
 a {
-    color: #38BDF8;
-    text-decoration: none;   /* removes the default underline */
+    color: #FFFFFF;
 }
 
-/* When the mouse HOVERs over a link, add an underline.
-   This is the basic :hover pseudo-class. */
-a:hover {
-    text-decoration: underline;
+/* 4) Every section is centered with a maximum width */
+.section, .hero, .footer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px 25px;
 }
 
-/* Every <section> and the header get the same padding around them,
-   so content never touches the edges of the window. */
-.section,
-.hero,
-.footer {
-    max-width: 1100px;      /* never wider than 1100px */
-    margin: 0 auto;         /* centers the block horizontally */
-    padding: 60px 25px;     /* 60px top/bottom, 25px left/right */
-}
-
-
-/* ============================================================
-   2) NAVIGATION BAR
-   A flex row: brand on the left, links pushed to the right.
-   ============================================================ */
-
+/* 5) Navigation bar: one row, name left, links right, white line below */
 .navbar {
-    display: flex;                       /* puts children side by side */
-    justify-content: space-between;      /* pushes brand left, links right */
-    align-items: center;                 /* vertically centers them */
-    padding: 18px 30px;                  /* space inside the bar */
-    background-color: #13161C;           /* dark slate background */
-    border-bottom: 1px solid #222630;    /* thin line under the bar */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    border-bottom: 2px solid #FFFFFF;
 }
 
-/* My name on the left side of the bar */
+/* 6) My name in the navigation bar */
 .brand {
     color: #FFFFFF;
     font-weight: bold;
-    font-size: 18px;
 }
 
-/* The list of links.
-   display: flex turns the list into a horizontal row.
-   list-style: none removes the bullet dots.
-   flex-wrap: wrap lets the links wrap onto a 2nd line on small screens. */
+/* 7) The list of navigation links, in a row with no bullet dots */
 .nav-links {
     display: flex;
     list-style: none;
     margin: 0;
     padding: 0;
-    flex-wrap: wrap;
-    gap: 20px;                           /* 20px space between each link */
+    gap: 15px;
 }
 
-/* Each nav link: small, uppercase, grey */
+/* 8) Each navigation link, small and white */
 .nav-links a {
-    color: #94A3B8;
+    color: #FFFFFF;
     font-size: 13px;
-    letter-spacing: 1px;                 /* extra space between letters */
-    text-transform: uppercase;           /* makes text CAPITAL letters */
 }
 
-/* Hover: the link turns cyan (the accent colour) */
-.nav-links a:hover {
-    color: #38BDF8;
-    text-decoration: none;
-}
-
-
-/* ============================================================
-   3) HERO / HEADER (first screen)
-   ============================================================ */
-
-/* The hero section is a FLEX ROW:
-   text on the left, photo on the right.
-   flex-wrap: wrap lets the photo drop below the text on small screens. */
+/* 9) Hero: text on the left, photo on the right (wraps on small screens) */
 .hero {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;            /* vertically centers text and photo */
-    justify-content: space-between; /* text left, photo right */
-    gap: 40px;                      /* space between text and photo */
-    padding-top: 90px;              /* extra space at the top so it breathes */
-    padding-bottom: 70px;
-}
-
-/* The text block on the left.
-   flex: 1 1 480px = grow to fill the space, but never smaller than 480px. */
-.hero-text {
-    flex: 1 1 480px;
-}
-
-/* My photo on the right side of the first page.
-   width/height make it a fixed 300x300 box,
-   object-fit: cover crops the photo to fill the box without stretching,
-   border-radius: 50% makes it a circle. */
-.hero-photo {
-    width: 300px;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid #222630;      /* subtle dark border around the photo */
-}
-
-/* Hover: the photo border turns cyan */
-.hero-photo:hover {
-    border-color: #38BDF8;
-}
-
-/* The big "Hi, I am Arush" headline */
-.hero h1 {
-    font-size: 52px;        /* very large text */
-    line-height: 1.1;
-    margin-bottom: 10px;
-}
-
-/* The line under the headline */
-.subtitle {
-    color: #38BDF8;         /* cyan accent */
-    font-size: 18px;
-    margin: 0 0 20px 0;
-}
-
-/* The short 2-sentence intro */
-.intro {
-    max-width: 620px;       /* keeps the paragraph narrow and readable */
-    font-size: 16px;
-    margin-bottom: 30px;
-}
-
-
-/* ---------- "Say Hi" button ---------- */
-
-/* The button is just an <a> link styled like a box.
-   display: inline-flex puts the icon and the text on one line,
-   with a small gap between them. */
-.say-hi {
-    display: inline-flex;
     align-items: center;
-    gap: 9px;
-    background-color: #38BDF8;       /* cyan background */
-    color: #0B0D10;                  /* dark text so it is readable */
-    font-weight: bold;
-    font-size: 15px;
-    padding: 12px 22px;              /* space inside the button */
-    border-radius: 8px;              /* slightly rounded corners */
+    justify-content: space-between;
+    gap: 30px;
 }
 
-/* Hover: make the button a little lighter (visual feedback) */
-.say-hi:hover {
-    background-color: #7DD3FC;
+/* 10) The text block of the hero, takes the free space */
+.hero-text {
+    flex: 1 1 400px;
+}
+
+/* 11) The subtitle under the big headline */
+.subtitle {
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+/* 12) The intro paragraph, kept narrow so it is easy to read */
+.intro {
+    max-width: 600px;
+}
+
+/* 13) My photo: sharp square, 2px white border */
+.hero-photo {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border: 2px solid #FFFFFF;
+}
+
+/* 14) "Say Hi" button: white box, black text, sharp corners */
+.say-hi {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 12px 22px;
+    border: 2px solid #FFFFFF;
     text-decoration: none;
+    font-weight: bold;
 }
 
-/* The envelope SVG icon inherits the button's text colour */
-.mail-icon {
-    color: #0B0D10;
-}
-
-
-/* ============================================================
-   4) SECTION HEADINGS (shared by every section)
-   ============================================================ */
-
-/* The small mono label like "// 02 - COURSEWORK PRs" */
+/* 15) Small label above each section heading */
 .section-label {
-    font-family: monospace;          /* typewriter-style font */
-    color: #38BDF8;
     font-size: 13px;
-    letter-spacing: 1px;
     margin-bottom: 8px;
 }
 
-/* The big white heading of each section */
-.section h2 {
-    font-size: 34px;
-    margin-bottom: 30px;
-}
-
-
-/* ============================================================
-   5) ABOUT SECTION
-   ============================================================ */
-
+/* 16) The About paragraph, kept narrow */
 .about-text {
-    max-width: 750px;              /* readable width */
-    font-size: 16px;
+    max-width: 750px;
 }
 
-
-/* ============================================================
-   6) CARD ROWS (used by Assignments and Software sections)
-   This is the rule that puts cards SIDE BY SIDE.
-   ============================================================ */
-
-/* display: flex        → children sit in one horizontal row
-   flex-wrap: wrap      → when a row is full, cards drop to the next line
-   gap: 20px            → 20px of space between every card */
+/* 17) Card row: cards sit side by side and wrap to the next line if full */
 .cards {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
 
-
-/* ============================================================
-   7) ASSIGNMENT (GeeksforGeeks PR) CARDS
-   ============================================================ */
-
-/* A single PR card */
+/* 18) One card: white border, sharp corners, minimum width 280px */
 .card {
-    background-color: #13161C;              /* dark slate card */
-    border: 1px solid #222630;              /* subtle 1px border */
-    border-radius: 8px;                     /* rounded corners */
-    padding: 22px;                          /* space inside the card */
-    flex: 1 1 300px;                        /* card grows to fill the row, min 300px */
-    display: flex;
-    flex-direction: column;                 /* stack title, text and link vertically */
-}
-
-/* Hover: the border lights up in cyan (simple, no animation needed) */
-.card:hover {
-    border-color: #38BDF8;
-}
-
-/* The top row of the card: PR number on the left, green tag on the right */
-.card-top {
-    display: flex;
-    justify-content: space-between;         /* pushes them to the two ends */
-    align-items: center;
-    margin-bottom: 12px;
-}
-
-/* PR number in cyan monospace */
-.pr-number {
-    font-family: monospace;
-    color: #38BDF8;
-    font-size: 14px;
-}
-
-/* The small green "Completed" tag */
-.tag-done {
-    color: #4ADE80;                         /* green text */
-    background-color: rgba(74, 222, 128, 0.10);  /* very light green background */
-    border: 1px solid rgba(74, 222, 128, 0.35);  /* light green border */
-    border-radius: 20px;                    /* pill shape */
-    font-size: 11px;
-    font-family: monospace;
-    text-transform: uppercase;
-    padding: 3px 10px;                      /* space inside the pill */
-}
-
-/* The card paragraph */
-.card p {
-    font-size: 14px;
-    margin: 0 0 18px 0;
-    flex-grow: 1;                           /* pushes the link to the bottom */
-}
-
-/* The "View PR on GitHub →" link */
-.pr-link {
-    font-size: 13px;
-    font-family: monospace;
-}
-
-
-/* ============================================================
-   8) SECTION HEADING ROW (title left, "VIEW ALL" right)
-   ============================================================ */
-
-.heading-row {
-    display: flex;                        /* one horizontal line */
-    justify-content: space-between;       /* title left, link right */
-    align-items: center;                  /* vertically centered */
-    flex-wrap: wrap;                      /* wraps on small screens */
-    gap: 10px;
-    margin-bottom: 30px;
-}
-
-.heading-row h2 {
-    margin-bottom: 0;                     /* the row already adds space below */
-}
-
-/* The small "VIEW ALL ON GITHUB →" link */
-.view-all {
-    font-family: monospace;
-    font-size: 13px;
-    letter-spacing: 1px;
-}
-
-
-/* ============================================================
-   9) SOFTWARE PROJECT CARDS
-   banner → title → description → tags → GitHub link
-   ============================================================ */
-
-.project-card {
-    background-color: #13161C;
-    border: 1px solid #222630;
-    border-radius: 8px;
-    overflow: hidden;                     /* clips the banner to the rounded corners */
-    flex: 1 1 300px;                      /* grows to fill the row, min 300px */
-    display: flex;
-    flex-direction: column;
-}
-
-.project-card:hover {
-    border-color: #38BDF8;                /* cyan border on hover */
-}
-
-/* ---------- The gradient banner ----------
-   height: 150px  → fixed height rectangle
-   border-radius  → rounded bottom corners
-   linear-gradient(...) → blends two colours from left to right.
-   Each .banner-x class below uses a different colour pair. */
-.banner {
-    height: 150px;
-    border-radius: 8px;
-}
-
-.banner-1 { background: linear-gradient(90deg, #14B8A6, #F97316); }  /* teal → orange  */
-.banner-2 { background: linear-gradient(90deg, #F43F5E, #8B5CF6); }  /* coral → purple */
-.banner-3 { background: linear-gradient(90deg, #2563EB, #06B6D4); }  /* blue → cyan    */
-.banner-4 { background: linear-gradient(90deg, #8B5CF6, #EC4899); }  /* purple → pink  */
-.banner-5 { background: linear-gradient(90deg, #059669, #84CC16); }  /* green → lime   */
-.banner-6 { background: linear-gradient(90deg, #0EA5E9, #A855F7); }  /* sky → violet   */
-.banner-7 { background: linear-gradient(90deg, #F59E0B, #EF4444); }  /* amber → red    */
-
-/* The body of the card (everything under the banner) */
-.project-body {
+    border: 2px solid #FFFFFF;
     padding: 20px;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;                          /* lets the body fill the card height */
+    flex: 1 1 280px;
 }
 
-/* Repository name in bold white */
-.project-card h3 {
-    font-size: 18px;
-    margin-bottom: 8px;
-}
-
-/* 2–3 lines of muted grey description */
-.project-card p {
-    font-size: 14px;
-    margin: 0 0 14px 0;
-    flex-grow: 1;                          /* pushes tags and link downwards */
-}
-
-/* Uppercase cyan tech tags in monospace */
-.tech-tags {
-    font-family: monospace;
-    font-size: 12px;
-    letter-spacing: 1px;
-    color: #38BDF8 !important;
-    text-transform: uppercase;
-    margin-bottom: 16px !important;
-}
-
-/* The "GitHub →" link at the bottom of every card */
-.repo-link {
-    font-family: monospace;
+/* 19) The PR number line at the top of each assignment card */
+.pr-number {
     font-size: 13px;
-    border-top: 1px solid #222630;         /* thin divider line above the link */
-    padding-top: 14px;
+    margin-bottom: 10px;
 }
 
+/* 20) The white tech bar at the top of each project card */
+.banner {
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 8px;
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 15px;
+}
 
-/* ============================================================
-   10) SKILLS — two cards side by side
-   ============================================================ */
+/* 21) Heading row: big title left, "view all" link right */
+.heading-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
 
-/* A flex row: exactly two cards, each taking half the width.
-   flex-wrap: wrap makes them stack on small screens. */
+/* 22) The heading inside that row has no space below it */
+.heading-row h2 {
+    margin-bottom: 0;
+}
+
+/* 23) Skills row: two cards side by side */
 .skills-row {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
 
+/* 24) One skill card: white border, sharp corners */
 .skill-card {
-    background-color: #13161C;
-    border: 1px solid #222630;
-    border-radius: 8px;
-    padding: 25px;
-    flex: 1 1 300px;          /* each card takes ~half the row */
+    border: 2px solid #FFFFFF;
+    padding: 20px;
+    flex: 1 1 300px;
 }
 
-.skill-card:hover {
-    border-color: #38BDF8;
-}
-
-.skill-card h3 {
-    font-size: 17px;
-    margin-bottom: 15px;
-}
-
-/* The list of skills inside each card */
-.skill-card ul {
+/* 25) The skill list text has no extra space around it */
+.skill-card p {
     margin: 0;
-    padding: 0;
-    list-style: none;          /* removes bullet dots */
 }
 
-.skill-card li {
-    padding: 7px 0;            /* space above/below each skill */
-    border-bottom: 1px solid #222630;  /* thin divider between items */
-    font-size: 14px;
-}
-
-/* Remove the divider under the very last item */
-.skill-card li:last-child {
-    border-bottom: none;
-}
-
-
-/* ============================================================
-   11) CONTACT & FOOTER
-   ============================================================ */
-
+/* 26) Footer: full width, white line on top, centered text */
 .footer {
-    background-color: #13161C;              /* slightly lighter than the page */
-    border-top: 1px solid #222630;          /* line separating it from the page */
-    max-width: none;                        /* footer spans the full width */
-    padding: 60px 25px 40px;                /* extra padding at the bottom */
-}
-
-/* The footer heading and label are centered */
-.footer .section-label,
-.footer h2 {
+    max-width: none;
+    border-top: 2px solid #FFFFFF;
     text-align: center;
 }
 
-/* One contact row (Phone / Gmail / LinkedIn / GitHub) */
+/* 27) One contact line */
 .contact-line {
-    text-align: center;                     /* centered text */
     font-size: 15px;
-    margin: 10px 0;
+    margin: 8px 0;
 }
 
-/* The grey word in front of each value, e.g. "Phone:" */
-.contact-line a {
-    color: #38BDF8;
-}
-
-/* Placeholder value the user can edit (the phone number) */
-.placeholder {
-    color: #94A3B8;
-}
-
-/* Small copyright text at the very bottom */
+/* 28) The small copyright line at the bottom */
 .copyright {
-    text-align: center;
     font-size: 12px;
-    color: #64748B;
-    margin-top: 35px;
+    margin-top: 30px;
 }

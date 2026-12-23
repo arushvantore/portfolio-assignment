@@ -1,379 +1,216 @@
-<!-- ============================================================
-     PERSONAL PORTFOLIO — Arush Prasad
-     This file is called index.html.
-     It is the only HTML file of the website.
-     It is connected to the stylesheet style.css with the <link> tag below.
-     ============================================================ -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 
-    <!-- The <head> part tells the browser things it needs BEFORE showing the page. -->
+    <!-- Basic page settings -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arush Prasad — Portfolio</title>
 
-    <!-- THE MOST IMPORTANT LINE:
-         This <link> tag connects index.html to style.css.
-         rel="stylesheet"  = "I am linking a stylesheet (a CSS file)"
-         href="style.css"  = "the file is named style.css and sits in the same folder"
-         Without this line the page would be plain white text with no dark theme. -->
+    <!-- Connects this page to the stylesheet (style.css) -->
     <link rel="stylesheet" href="style.css">
 
 </head>
 <body>
 
-    <!-- ============================================================
-         SECTION 1 — TOP NAVIGATION BAR
-         <nav> is the semantic tag for a menu.
-         Left side: my name. Right side: the menu links + GH / IN shortcuts.
-         ============================================================ -->
-    <nav class="navbar">
+<!-- ========== TOP NAVIGATION: name on the left, links on the right ========== -->
+<nav class="navbar">
+    <div class="brand">Arush Prasad_</div>
+    <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#assignments">ASSIGNMENTS</a></li>
+        <li><a href="#software">SOFTWARE</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="https://github.com/arushvantore" target="_blank">GH</a></li>
+        <li><a href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">IN</a></li>
+    </ul>
+</nav>
 
-        <!-- Left side of the navbar: my name brand -->
-        <div class="brand">Arush Prasad_</div>
+<!-- ========== HERO: title, subtitle, intro, button and photo ========== -->
+<header id="home" class="hero">
 
-        <!-- Right side of the navbar: the page links.
-             Each link uses href="#id" to jump to that section of the same page. -->
-        <ul class="nav-links">
-            <li><a href="#home">HOME</a></li>
-            <li><a href="#about">ABOUT</a></li>
-            <li><a href="#assignments">ASSIGNMENTS</a></li>
-            <li><a href="#software">SOFTWARE</a></li>
-            <li><a href="#skills">SKILLS</a></li>
-            <li><a href="#contact">CONTACT</a></li>
-
-            <!-- Short external links: GH = GitHub, IN = LinkedIn -->
-            <li><a href="https://github.com/arushvantore" target="_blank">GH</a></li>
-            <li><a href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">IN</a></li>
-        </ul>
-
-    </nav>
-
-
-    <!-- ============================================================
-         SECTION 2 — HERO / FIRST PAGE
-         <header id="home"> is the big opening block at the top.
-         The id="home" is what the HOME link points to.
-         ============================================================ -->
-    <header id="home" class="hero">
-
-        <!-- LEFT SIDE: all the text of the first page.
-             This div groups the headline, subtitle, intro and button together,
-             so the photo can sit NEXT to it on the right. -->
-        <div class="hero-text">
-
-            <!-- The big headline of the page -->
-            <h1>Hi, I am Arush</h1>
-
-            <!-- The subtitle under the headline -->
-            <p class="subtitle">B.Tech Student — Software &amp; AI Essentials</p>
-
-            <!-- Two-sentence intro about me -->
-            <p class="intro">
-                I enjoy building small, useful software tools that make everyday tasks easier.
-                Right now I am exploring Artificial Intelligence — how LLMs work and how to use them responsibly.
-            </p>
-
-            <!-- "Say Hi" BUTTON.
-                 This is a normal <a> link that opens Gmail in "compose" mode.
-                 The href below is Gmail's compose address:
-                 https://mail.google.com/mail/?view=cm&to=EMAIL
-                 "view=cm" means "compose message", "to=" pre-fills my email address.
-                 target="_blank" opens it in a NEW tab. -->
-            <a class="say-hi" href="https://mail.google.com/mail/?view=cm&to=ark.cr7cosmic@gmail.com" target="_blank">
-                <!-- Inline SVG mail icon (a tiny drawing of an envelope, drawn with code) -->
-                <svg class="mail-icon" viewBox="0 0 24 24" width="18" height="18" fill="none"
-                     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                    <path d="M22 6l-10 7L2 6"></path>
-                </svg>
-                Say Hi
-            </a>
-
-        </div>
-
-        <!-- RIGHT SIDE: my photo.
-             <img> = "image". src="photo.jpg" is the picture file in this same folder.
-             alt="..." is read aloud by screen readers if the picture cannot load. -->
-        <img class="hero-photo" src="photo.jpg" alt="Arush Prasad photo">
-
-    </header>
-
-
-    <!-- ============================================================
-         SECTION 3 — ABOUT ME
-         id="about" is the target of the ABOUT link.
-         ============================================================ -->
-    <section id="about" class="section">
-
-        <!-- Small mono-style label above every section heading -->
-        <p class="section-label">// 01 - ABOUT</p>
-
-        <!-- Section heading -->
-        <h2>About me.</h2>
-
-        <!-- One paragraph about my journey -->
-        <p class="about-text">
-            I am a B.Tech student in the Software &amp; AI Essentials course. In this course I learned how
-            real software is written and shared: I write code, save it with Git, push it to GitHub, and
-            open Pull Requests so others can review my work. My 5 GeeksforGeeks assignment pull requests
-            are listed in the next section, and I am slowly building my own small projects as well.
+    <!-- Left side: all the text -->
+    <div class="hero-text">
+        <h1>Hi, I am Arush</h1>
+        <p class="subtitle">B.Tech Student — Computer Science Engineering and AI</p>
+        <p class="intro">
+            I enjoy building small, useful software tools that make everyday tasks easier.
+            Right now I am exploring Artificial Intelligence — how LLMs work and how to use them responsibly.
         </p>
 
-    </section>
+        <!-- "Say Hi" button: opens Gmail in compose mode, in a new tab -->
+        <a class="say-hi" href="https://mail.google.com/mail/?view=cm&to=ark.cr7cosmic@gmail.com" target="_blank">Say Hi</a>
+    </div>
 
+    <!-- Right side: my photo (photo.jpg is in the same folder) -->
+    <img class="hero-photo" src="photo.jpg" alt="Arush Prasad">
 
-    <!-- ============================================================
-         SECTION 4 — COURSE ASSIGNMENTS (my 5 GeeksforGeeks PRs)
-         Each PR is one dark card with: PR number + title,
-         a one-line summary, a green "Completed" tag, and a link to GitHub.
-         ============================================================ -->
-    <section id="assignments" class="section">
+</header>
 
-        <p class="section-label">// 02 - COURSEWORK PRs</p>
-        <h2>GeeksforGeeks Assignments.</h2>
+<!-- ========== ABOUT ME ========== -->
+<section id="about" class="section">
+    <p class="section-label">// 01 - ABOUT</p>
+    <h2>About me.</h2>
+    <p class="about-text">
+        I am a B.Tech student in the Computer Science Engineering and AI course. In this course I
+        learned how real software is written and shared: I write code, save it with Git, push it to
+        GitHub, and open Pull Requests so others can review my work. My 5 GeeksforGeeks assignment
+        pull requests are listed in the next section.
+    </p>
+</section>
 
-        <!-- flex-wrap: wrap  = cards sit side by side and drop to the next line when out of space -->
-        <div class="cards">
+<!-- ========== COURSE ASSIGNMENTS: my 5 GeeksforGeeks pull requests ========== -->
+<section id="assignments" class="section">
+    <p class="section-label">// 02 - COURSEWORK PRs</p>
+    <h2>GeeksforGeeks Assignments.</h2>
 
-            <!-- ---------- PR CARD 1 ---------- -->
-            <article class="card">
-                <div class="card-top">
-                    <!-- PR number in cyan -->
-                    <span class="pr-number">PR #26</span>
-                    <!-- Small green "Completed" tag -->
-                    <span class="tag-done">Completed</span>
-                </div>
-                <h3>F1-0115 explain cartesian_product.py</h3>
-                <p>Explained what cartesian_product.py does — it prints pairs from two lists of numbers.</p>
-                <a class="pr-link" href="https://github.com/nst-org/geekcomputers-Python/pull/26" target="_blank">View PR on GitHub →</a>
-            </article>
+    <!-- The row that places the 5 cards side by side -->
+    <div class="cards">
 
-            <!-- ---------- PR CARD 2 ---------- -->
-            <article class="card">
-                <div class="card-top">
-                    <span class="pr-number">PR #27</span>
-                    <span class="tag-done">Completed</span>
-                </div>
-                <h3>verify lowercase count in question 5</h3>
-                <p>Checked that the Counter class counts letters correctly and matched it against shell commands.</p>
-                <a class="pr-link" href="https://github.com/nst-org/geekcomputers-Python/pull/27" target="_blank">View PR on GitHub →</a>
-            </article>
-
-            <!-- ---------- PR CARD 3 ---------- -->
-            <article class="card">
-                <div class="card-top">
-                    <span class="pr-number">PR #34</span>
-                    <span class="tag-done">Completed</span>
-                </div>
-                <h3>document webcam camera not found edge case</h3>
-                <p>Documented that webcam.py never stops its loop when no camera is connected.</p>
-                <a class="pr-link" href="https://github.com/nst-org/geekcomputers-Python/pull/34" target="_blank">View PR on GitHub →</a>
-            </article>
-
-            <!-- ---------- PR CARD 4 ---------- -->
-            <article class="card">
-                <div class="card-top">
-                    <span class="pr-number">PR #39</span>
-                    <span class="tag-done">Completed</span>
-                </div>
-                <h3>fix rook.py taken check bug</h3>
-                <p>Fixed a bug where rook.py compared the wrong list sizes instead of checking x and y coordinates.</p>
-                <a class="pr-link" href="https://github.com/nst-org/geekcomputers-Python/pull/39" target="_blank">View PR on GitHub →</a>
-            </article>
-
-            <!-- ---------- PR CARD 5 ---------- -->
-            <article class="card">
-                <div class="card-top">
-                    <span class="pr-number">PR #40</span>
-                    <span class="tag-done">Completed</span>
-                </div>
-                <h3>add board position diagram to tic-tac-toe5.py</h3>
-                <p>Added a beginner-friendly board position diagram; the tests still pass after the change.</p>
-                <a class="pr-link" href="https://github.com/nst-org/geekcomputers-Python/pull/40" target="_blank">View PR on GitHub →</a>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- ============================================================
-         SECTION 5 — SELECTED SOFTWARE PROJECTS
-         A heading row (title on the left, "VIEW ALL" link on the right)
-         followed by a flex row of project cards.
-         Each card: gradient banner → title → description → tags → GitHub link.
-         ============================================================ -->
-    <section id="software" class="section">
-
-        <p class="section-label">// 03 - SOFTWARE</p>
-
-        <!-- Heading row: the big title and the "view all" link sit on the same line.
-             justify-content: space-between pushes them to the two ends. -->
-        <div class="heading-row">
-            <h2>Things I've built.</h2>
-            <a class="view-all" href="https://github.com/arushvantore?tab=repositories" target="_blank">VIEW ALL ON GITHUB →</a>
+        <!-- PR 1 -->
+        <div class="card">
+            <p class="pr-number">PR #26 — COMPLETED</p>
+            <h3>F1-0115 explain cartesian_product.py</h3>
+            <p>Explained what cartesian_product.py does — it prints pairs from two lists of numbers.</p>
+            <a href="https://github.com/nst-org/geekcomputers-Python/pull/26" target="_blank">View PR on GitHub →</a>
         </div>
 
-        <!-- The row of project cards.
-             display: flex        → puts cards side by side in a row
-             flex-wrap: wrap      → a card moves to the next line if there is no space
-             gap: 20px            → 20 pixels of empty space between cards -->
-        <div class="cards project-cards">
-
-            <!-- ---------- PROJECT CARD 1 : mentor-kit ---------- -->
-            <article class="project-card">
-                <!-- Top banner: a plain rectangle filled with a 2-colour gradient -->
-                <div class="banner banner-1"></div>
-                <div class="project-body">
-                    <h3>mentor-kit</h3>
-                    <p>AI mentor kit: a read-only college portal plus study plans, notes and a quiz loop.
-                       Hand it to any AI and say "teach me".</p>
-                    <p class="tech-tags">PYTHON • AI • GITHUB</p>
-                    <!-- target="_blank" opens the repository in a new browser tab -->
-                    <a class="repo-link" href="https://github.com/arushvantore/mentor-kit" target="_blank">GitHub →</a>
-                </div>
-            </article>
-
-            <!-- ---------- PROJECT CARD 2 : lappy-transform-sound ---------- -->
-            <article class="project-card">
-                <div class="banner banner-2"></div>
-                <div class="project-body">
-                    <h3>lappy-transform-sound</h3>
-                    <p>A tiny web page where one tap plays a "transform" sound, generated live
-                       with the browser's Web Audio API.</p>
-                    <p class="tech-tags">HTML • CSS • WEB AUDIO</p>
-                    <a class="repo-link" href="https://github.com/arushvantore/lappy-transform-sound" target="_blank">GitHub →</a>
-                </div>
-            </article>
-
-            <!-- ---------- PROJECT CARD 3 : edge-network-radar ---------- -->
-            <article class="project-card">
-                <div class="banner banner-3"></div>
-                <div class="project-body">
-                    <h3>edge-network-radar</h3>
-                    <p>A small set of Shell scripts I wrote to run quick network checks
-                       straight from the command line.</p>
-                    <p class="tech-tags">SHELL • LINUX • AUTOMATION</p>
-                    <a class="repo-link" href="https://github.com/arushvantore/edge-network-radar" target="_blank">GitHub →</a>
-                </div>
-            </article>
-
-            <!-- ---------- PROJECT CARD 4 : collision_dynamics ---------- -->
-            <article class="project-card">
-                <div class="banner banner-4"></div>
-                <div class="project-body">
-                    <h3>collision_dynamics</h3>
-                    <p>An HTML page that visualises a simple collision-dynamics simulation
-                       directly in the browser — no libraries needed.</p>
-                    <p class="tech-tags">HTML • CSS • PHYSICS</p>
-                    <a class="repo-link" href="https://github.com/arushvantore/collision_dynamics" target="_blank">GitHub →</a>
-                </div>
-            </article>
-
-            <!-- ---------- PROJECT CARD 5 : geekcomputers-Python ---------- -->
-            <article class="project-card">
-                <div class="banner banner-5"></div>
-                <div class="project-body">
-                    <h3>geekcomputers-Python</h3>
-                    <p>My fork of the GeeksforGeeks Python examples. I studied the scripts,
-                       ran the tests, fixed bugs and opened pull requests.</p>
-                    <p class="tech-tags">PYTHON • FORK • MIT</p>
-                    <a class="repo-link" href="https://github.com/arushvantore/geekcomputers-Python" target="_blank">GitHub →</a>
-                </div>
-            </article>
-
-            <!-- ---------- PROJECT CARD 6 : llm-pipeline-explorer ---------- -->
-            <article class="project-card">
-                <div class="banner banner-6"></div>
-                <div class="project-body">
-                    <h3>llm-pipeline-explorer</h3>
-                    <p>A single-file teaching page that explains the LLM pipeline:
-                       tokenizers, embeddings and an interactive 3D plot.</p>
-                    <p class="tech-tags">HTML • CSS • LLM</p>
-                    <a class="repo-link" href="https://github.com/arushvantore/llm-pipeline-explorer" target="_blank">GitHub →</a>
-                </div>
-            </article>
-
-            <!-- ---------- PROJECT CARD 7 : schedule_planner ---------- -->
-            <article class="project-card">
-                <div class="banner banner-7"></div>
-                <div class="project-body">
-                    <h3>schedule_planner</h3>
-                    <p>A Python schedule planner that turns my class timetable
-                       into a simple day-by-day plan.</p>
-                    <p class="tech-tags">PYTHON • PLANNER • CLI</p>
-                    <a class="repo-link" href="https://github.com/arushvantore/schedule_planner" target="_blank">GitHub →</a>
-                </div>
-            </article>
-
+        <!-- PR 2 -->
+        <div class="card">
+            <p class="pr-number">PR #27 — COMPLETED</p>
+            <h3>verify lowercase count in question 5</h3>
+            <p>Checked that the Counter class counts letters correctly and matched it against shell commands.</p>
+            <a href="https://github.com/nst-org/geekcomputers-Python/pull/27" target="_blank">View PR on GitHub →</a>
         </div>
-    </section>
 
-
-    <!-- ============================================================
-         SECTION 6 — SKILLS
-         Two dark cards sitting side by side (a flex row).
-         ============================================================ -->
-    <section id="skills" class="section">
-
-        <p class="section-label">// 04 - SKILLS</p>
-        <h2>Skills.</h2>
-
-        <!-- skills-row is a flex container so the two cards go side by side -->
-        <div class="skills-row">
-
-            <!-- Card 1: Software skills -->
-            <div class="skill-card">
-                <h3>Software &amp; Git Essentials</h3>
-                <ul>
-                    <li>HTML5</li>
-                    <li>CSS3</li>
-                    <li>Git</li>
-                    <li>GitHub Pull Requests</li>
-                    <li>Problem Solving</li>
-                </ul>
-            </div>
-
-            <!-- Card 2: AI skills -->
-            <div class="skill-card">
-                <h3>AI &amp; Data Essentials</h3>
-                <ul>
-                    <li>Prompt Engineering</li>
-                    <li>LLM Workflows</li>
-                    <li>Python Basics</li>
-                    <li>Data Analysis</li>
-                </ul>
-            </div>
-
+        <!-- PR 3 -->
+        <div class="card">
+            <p class="pr-number">PR #34 — COMPLETED</p>
+            <h3>document webcam camera not found edge case</h3>
+            <p>Documented that webcam.py never stops its loop when no camera is connected.</p>
+            <a href="https://github.com/nst-org/geekcomputers-Python/pull/34" target="_blank">View PR on GitHub →</a>
         </div>
-    </section>
 
+        <!-- PR 4 -->
+        <div class="card">
+            <p class="pr-number">PR #39 — COMPLETED</p>
+            <h3>fix rook.py taken check bug</h3>
+            <p>Fixed a bug where rook.py compared the wrong list sizes instead of checking x and y coordinates.</p>
+            <a href="https://github.com/nst-org/geekcomputers-Python/pull/39" target="_blank">View PR on GitHub →</a>
+        </div>
 
-    <!-- ============================================================
-         SECTION 7 — CONTACT & FOOTER
-         <footer> is the standard tag for the bottom block of a page.
-         ============================================================ -->
-    <footer id="contact" class="footer">
+        <!-- PR 5 -->
+        <div class="card">
+            <p class="pr-number">PR #40 — COMPLETED</p>
+            <h3>add board position diagram to tic-tac-toe5.py</h3>
+            <p>Added a beginner-friendly board position diagram; the tests still pass after the change.</p>
+            <a href="https://github.com/nst-org/geekcomputers-Python/pull/40" target="_blank">View PR on GitHub →</a>
+        </div>
 
-        <p class="section-label">// 05 - CONTACT</p>
-        <h2>Let's talk.</h2>
+    </div>
+</section>
 
-        <!-- Each line is a normal link, so the browser knows what to do when clicked -->
-        <p class="contact-line">Phone: <span class="placeholder">+91 XXXXX XXXXX</span></p>
+<!-- ========== SOFTWARE PROJECTS: 7 cards I picked ========== -->
+<section id="software" class="section">
+    <p class="section-label">// 03 - SOFTWARE</p>
 
-        <!-- mailto: opens the visitor's own mail app addressed to me -->
-        <p class="contact-line">Gmail: <a href="mailto:ark.cr7cosmic@gmail.com">ark.cr7cosmic@gmail.com</a></p>
+    <!-- Title on the left, "view all" link on the right -->
+    <div class="heading-row">
+        <h2>Things I've built.</h2>
+        <a href="https://github.com/arushvantore?tab=repositories" target="_blank">VIEW ALL ON GITHUB →</a>
+    </div>
 
-        <p class="contact-line">LinkedIn: <a href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">arush-prasad-9b0aa1414</a></p>
+    <!-- The row that places the 7 cards side by side -->
+    <div class="cards">
 
-        <p class="contact-line">GitHub: <a href="https://github.com/arushvantore" target="_blank">github.com/arushvantore</a></p>
+        <!-- Project 1 -->
+        <div class="card">
+            <div class="banner">PYTHON • AI</div>
+            <h3>mentor-kit</h3>
+            <p>AI mentor kit: a read-only college portal plus study plans, notes and a quiz loop. Hand it to any AI and say "teach me".</p>
+            <a href="https://github.com/arushvantore/mentor-kit" target="_blank">GitHub →</a>
+        </div>
 
-        <!-- Small copyright line at the very bottom -->
-        <p class="copyright">© 2026 Arush Prasad — Built with plain HTML &amp; CSS.</p>
+        <!-- Project 2 -->
+        <div class="card">
+            <div class="banner">HTML • WEB AUDIO</div>
+            <h3>lappy-transform-sound</h3>
+            <p>A tiny web page where one tap plays a "transform" sound, generated live with the browser's Web Audio API.</p>
+            <a href="https://github.com/arushvantore/lappy-transform-sound" target="_blank">GitHub →</a>
+        </div>
 
-    </footer>
+        <!-- Project 3 -->
+        <div class="card">
+            <div class="banner">SHELL • LINUX</div>
+            <h3>edge-network-radar</h3>
+            <p>A small set of Shell scripts I wrote to run quick network checks straight from the command line.</p>
+            <a href="https://github.com/arushvantore/edge-network-radar" target="_blank">GitHub →</a>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="card">
+            <div class="banner">HTML • PHYSICS</div>
+            <h3>collision_dynamics</h3>
+            <p>An HTML page that visualises a simple collision-dynamics simulation directly in the browser — no libraries needed.</p>
+            <a href="https://github.com/arushvantore/collision_dynamics" target="_blank">GitHub →</a>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="card">
+            <div class="banner">PYTHON • FORK</div>
+            <h3>geekcomputers-Python</h3>
+            <p>My fork of the GeeksforGeeks Python examples. I studied the scripts, ran the tests, fixed bugs and opened pull requests.</p>
+            <a href="https://github.com/arushvantore/geekcomputers-Python" target="_blank">GitHub →</a>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="card">
+            <div class="banner">HTML • LLM</div>
+            <h3>llm-pipeline-explorer</h3>
+            <p>A single-file teaching page that explains the LLM pipeline: tokenizers, embeddings and an interactive 3D plot.</p>
+            <a href="https://github.com/arushvantore/llm-pipeline-explorer" target="_blank">GitHub →</a>
+        </div>
+
+        <!-- Project 7 -->
+        <div class="card">
+            <div class="banner">PYTHON • CLI</div>
+            <h3>schedule_planner</h3>
+            <p>A Python schedule planner that turns my class timetable into a simple day-by-day plan.</p>
+            <a href="https://github.com/arushvantore/schedule_planner" target="_blank">GitHub →</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========== SKILLS: two cards side by side ========== -->
+<section id="skills" class="section">
+    <p class="section-label">// 04 - SKILLS</p>
+    <h2>Skills.</h2>
+
+    <div class="skills-row">
+        <div class="skill-card">
+            <h3>Software &amp; Git Essentials</h3>
+            <p>HTML5 • CSS3 • Git • GitHub Pull Requests • Problem Solving</p>
+        </div>
+        <div class="skill-card">
+            <h3>AI &amp; Data Essentials</h3>
+            <p>Prompt Engineering • LLM Workflows • Python Basics • Data Analysis</p>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CONTACT & FOOTER ========== -->
+<footer id="contact" class="footer">
+    <p class="section-label">// 05 - CONTACT</p>
+    <h2>Let's talk.</h2>
+    <p class="contact-line">Phone: +91 XXXXX XXXXX</p>
+    <p class="contact-line">Gmail: <a href="mailto:ark.cr7cosmic@gmail.com">ark.cr7cosmic@gmail.com</a></p>
+    <p class="contact-line">LinkedIn: <a href="https://www.linkedin.com/in/arush-prasad-9b0aa1414/" target="_blank">arush-prasad-9b0aa1414</a></p>
+    <p class="contact-line">GitHub: <a href="https://github.com/arushvantore" target="_blank">github.com/arushvantore</a></p>
+    <p class="copyright">© 2026 Arush Prasad — Built with plain HTML &amp; CSS.</p>
+</footer>
 
 </body>
 </html>
